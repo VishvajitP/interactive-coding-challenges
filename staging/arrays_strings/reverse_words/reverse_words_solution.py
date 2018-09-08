@@ -1,3 +1,4 @@
+import utils.session
 from nose.tools import assert_equal
 
 class UnitTest (object):
